@@ -78,6 +78,8 @@ Inspired by [all the other awesome things](https://github.com/bayandin/awesome-a
 - [EventCentric.Core](https://github.com/event-centric/EventCentric.Core)
 - [A simple event sourcing example with snapshots using lambda and dynamodb](https://theburningmonk.com/2019/08/a-simple-event-sourcing-example-with-snapshots-using-lambda-and-dynamodb/)
 - [Casino Engine](https://github.com/nekzabirov/IGaming-Game-Engine) - Production iGaming/casino engine in Kotlin/Ktor with a CQRS bus, auto-discovered command and query handlers, and a sealed domain-event hierarchy published to RabbitMQ after commit.
+- [go-ddd](https://github.com/sklinkert/go-ddd) - Production-grade Go DDD and CQRS template with value objects, atomic idempotent commands, domain events with a transactional outbox, and a 9-chapter tutorial.
+- [Prospecter](https://github.com/SO-LEAN/prospecterapp) - B2B prospecting application in PHP and Symfony with CQRS, asynchronous projections, and a transactional outbox on DynamoDB and EventBridge.
 
 ## Event Stores
 
@@ -108,6 +110,7 @@ Inspired by [all the other awesome things](https://github.com/bayandin/awesome-a
 - [OpenCQRS](https://www.opencqrs.com/) – Java CQRS Framework for the EventSourcingDB
 - [CQRSKit](https://github.com/patriceckhart/cqrskit) - A TypeScript CQRS and Event Sourcing framework with pluggable database adapters
 - [Bounda](https://github.com/bounda-dev/bounda) - Event sourcing and CQRS for TypeScript without the ceremony.
+- [pingfyd-runtime](https://github.com/ngesk2/pingfyd-runtime) - Deterministic replay kernel with a DAG-validated, event-sourced commit service, canonical hashing, and witness evidence for replayable, auditable systems.
 - [python-cqrs](https://github.com/vadikko2/python-cqrs) - Python CQRS framework with Transaction Outbox, Saga orchestration, and Mediator pattern support.
 - [nestjs-hexagonal](https://github.com/Softtor/nestjs-hexagonal) - Claude Code plugin for building NestJS bounded contexts with Hexagonal Architecture, DDD, CQRS, and event-driven patterns.
 - [Sharpino](https://www.sharpino.eu) - Opinionated F# Event library/framework using PostgreSQL as an event store.
