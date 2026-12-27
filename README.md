@@ -79,6 +79,7 @@ Inspired by [all the other awesome things](https://github.com/bayandin/awesome-a
 - [A simple event sourcing example with snapshots using lambda and dynamodb](https://theburningmonk.com/2019/08/a-simple-event-sourcing-example-with-snapshots-using-lambda-and-dynamodb/)
 - [Casino Engine](https://github.com/nekzabirov/IGaming-Game-Engine) - Production iGaming/casino engine in Kotlin/Ktor with a CQRS bus, auto-discovered command and query handlers, and a sealed domain-event hierarchy published to RabbitMQ after commit.
 - [go-ddd](https://github.com/sklinkert/go-ddd) - Production-grade Go DDD and CQRS template with value objects, atomic idempotent commands, domain events with a transactional outbox, and a 9-chapter tutorial.
+- [Prospecter](https://github.com/SO-LEAN/prospecterapp) - B2B prospecting application in PHP and Symfony with CQRS, asynchronous projections, and a transactional outbox on DynamoDB and EventBridge.
 
 ## Event Stores
 
