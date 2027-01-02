@@ -115,6 +115,7 @@ Inspired by [all the other awesome things](https://github.com/bayandin/awesome-a
 - [nestjs-hexagonal](https://github.com/Softtor/nestjs-hexagonal) - Claude Code plugin for building NestJS bounded contexts with Hexagonal Architecture, DDD, CQRS, and event-driven patterns.
 - [Sharpino](https://www.sharpino.eu) - Opinionated F# Event library/framework using PostgreSQL as an event store.
 - [Cratis Arc](https://github.com/Cratis/Arc) - Opinionated CQRS framework for ASP.NET Core with commands, queries and generated TypeScript proxies.
+- [Sourcery](https://github.com/redhaven-oss/sourcery) - Event sourcing for Laravel for Rust, with aggregates, projectors, reactors and snapshots.
 - [StreamRune](https://github.com/StreamRune/streamrune) - Java CQRS and event sourcing framework on PostgreSQL or SQLite, for Spring Boot, Quarkus and Micronaut.
 
 ## Tools
